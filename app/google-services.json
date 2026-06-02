@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "880406624896",
+    "project_id": "battery-analyser-app",
+    "storage_bucket": "battery-analyser-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:880406624896:android:c764a9c563f06688cd4465",
+        "android_client_info": {
+          "package_name": "com.example.batteryanalyser"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "880406624896-vdlusbkovidmn894e2t20t5scd6harmr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.batteryanalyser",
+            "certificate_hash": "48c55726c866690e4e12cad9f6c876520f377537"
+          }
+        },
+        {
+          "client_id": "880406624896-ntkro3gu96k3ngo011n5iai9rvgblrde.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApf8gGbRSEYvXXFIKNybPkp4pGoPYAQfo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "880406624896-ntkro3gu96k3ngo011n5iai9rvgblrde.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

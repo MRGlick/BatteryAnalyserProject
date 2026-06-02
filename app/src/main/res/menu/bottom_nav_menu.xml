@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_battery"
+        android:icon="@drawable/battery_ic"
+        android:title="Battery" />
+    <item
+        android:id="@+id/navigation_history"
+        android:icon="@drawable/history_ic"
+        android:title="History" />
+    <item
+        android:id="@+id/navigation_health"
+        android:icon="@drawable/health_ic"
+        android:title="Health" />
+</menu>

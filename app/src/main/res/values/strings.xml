@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">BatteryAnalyser</string>
+    <string name="battery_health_great">Battery Health: Great!</string>
+    <string name="battery_time_remaining">Loading...</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
